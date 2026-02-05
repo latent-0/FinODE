@@ -1,0 +1,40 @@
+# FINODE Dependencies
+
+# Core LLM & AI
+groq>=0.4.0
+pydantic>=2.0.0
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# NLP & Embeddings
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+
+# Numerical Computing
+numpy>=1.24.0
+scipy>=1.11.0
+torch>=2.0.0  # For potential Neural ODE extensions
+
+# Cryptography
+cryptography>=41.0.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+python-jose>=3.3.0
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Optional: Vector DB
+# faiss-cpu>=1.7.0  # Uncomment for FAISS support
+# milvus>=2.3.0     # Uncomment for Milvus support
